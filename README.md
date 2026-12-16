@@ -3,7 +3,8 @@
 飞带是桌面操作助手,动动嘴就能让 AI 操作电脑、跨软件干活，国内直接用，Mac 和 Windows 都支持。
 图形客户端提供苹果芯片 Mac（macOS 14 及以上）和 Windows x64 内测包。以下先介绍 Mac，Windows 的安装及构建见下文。
 
-![Uploading 12月16日(2).gif…]()
+<img width="426" height="240" alt="12月16日(2)" src="https://github.com/user-attachments/assets/ede778fa-7969-4871-a47b-b23aea04c613" />
+
 
 
 
