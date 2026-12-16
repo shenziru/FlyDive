@@ -2,6 +2,10 @@
 
 飞带是桌面操作助手。图形客户端提供苹果芯片 Mac（macOS 14 及以上）和 Windows x64 内测包。以下先介绍 Mac，Windows 的安装及构建见下文。
 
+内测申请，开发交流可进群
+<img width="784" height="784" alt="image" src="https://github.com/user-attachments/assets/b914a521-aeab-4863-96d4-7c38f7c22166" />
+
+
 ## 开始使用
 
 1. 内测包适用于 Apple 芯片 Mac。打开 DMG，将飞带拖入“应用程序”，从固定位置启动。无需另装 Python。临时签名构建未通过苹果公证，换版本可能需要重新授权。源码开发可用 `make app`，开发版依赖项目中的 `.venv`。
