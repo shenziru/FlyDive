@@ -1,6 +1,11 @@
 # 飞带 · FlyDive
 
-飞带是桌面操作助手。图形客户端提供苹果芯片 Mac（macOS 14 及以上）和 Windows x64 内测包。以下先介绍 Mac，Windows 的安装及构建见下文。
+飞带是桌面操作助手,动动嘴就能让 AI 操作电脑、跨软件干活，国内直接用，Mac 和 Windows 都支持。
+图形客户端提供苹果芯片 Mac（macOS 14 及以上）和 Windows x64 内测包。以下先介绍 Mac，Windows 的安装及构建见下文。
+
+![Uploading 12月16日(2).gif…]()
+
+
 
 内测申请，开发交流可进飞书群
 <img width="487" height="496" alt="image" src="https://github.com/user-attachments/assets/7c9640c1-af8d-4fba-8c34-f676538328f0" />
